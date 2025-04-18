@@ -196,7 +196,7 @@
 
         ```
         
- ## 4 – Allow URLs to Outbound connections
+## 4 – Allow URLs to Outbound connections
 1. Go to **Settings** → **Preferences** → **Limit outbound connections**  
     - Allowed hosts  :
         
