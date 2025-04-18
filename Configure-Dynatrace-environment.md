@@ -171,7 +171,7 @@
 5. **Save** the Pipeline
 
 ## 3 – Create a Dynamic route
-1. Go to **OpenPipeline** → **Logs** → **+ Dynamic routing**  
+1. Go to **OpenPipeline** → **Logs** → **+ Dynamic route**  
     - Name  :
         
         ```jsx
@@ -196,4 +196,12 @@
 
         ```
         
- 
+ ## 4 – Allow URLs to Outbound connections
+1. Go to **Settings** → **Preferences** → **Limit outbound connections**  
+    - Allowed hosts  :
+        
+        ```jsx
+        graph.microsoft.com
+        ip-api.com
+        login.microsoftonline.com
+        ```
