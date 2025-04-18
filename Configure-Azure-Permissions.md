@@ -58,7 +58,7 @@
             -----END CERTIFICATE-----`
 9. Select **API permissions** on the left side, then select **Add a permission > Microsoft Graph > Application permissions**.
     
-    ⚠️ Attention à ne pas sélectionner la permission **Delegated**
+    ⚠️ Be careful not to select the **Delegated** permission.
     
     ![](https://github.com/Phenisys/Documentation/blob/main/Screenshot_doc_MS_Teams_8.png?raw=true)
     
