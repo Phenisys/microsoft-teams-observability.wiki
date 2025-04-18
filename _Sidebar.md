@@ -1,5 +1,5 @@
 [Configuration Steps:](.)
-1. [Configure Azure Permissions](./azure-permissions)
+1. [Configure Azure Permissions](./Configure-Azure-Permissions)
 2. [Configure Dynatrace environment](./dynatrace-setup)
 3. [Install the MS Teams Observability App](./app-installation)
 4. [Deploy the Agent](./agent-deployment)
