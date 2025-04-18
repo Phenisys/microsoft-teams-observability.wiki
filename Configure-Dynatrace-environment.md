@@ -1,25 +1,42 @@
 ## 1 – Create a bucket
 
 1. Go to **Settings** (new UI) → **Storage Management** → **+ Bucket**  
-2. Fill in the bucket details  
-3. **Bucket name** 
+    - Name ⚠️ Respect the name and the case ⚠️  :
+        
+        ```jsx
+        ms_teams
+        ```
+        
+
+    - Display name:
+        
+        ```jsx
+        Microsoft Teams Observability
+        ```
+        
+    - Retention period (adjust as you want):
+        
+        ```tsx
+        90
+        ```
+        
+    - Bucket table type
+        
+        ```tsx
+        logs
+        ```
     
-    ⚠️ Respect the name and the case ⚠️  
-
-    ```txt
-    ms_teams
-    ```
-
-4. Enter the desired retention period  
-5. Select the **logs** table type 
-6. Click **Create**  
-
 
 ## 2 - Create the Pipeline
 
 1. Go to **OpenPipeline** → **Logs** → **Pipelines** → **+ Pipeline**
-2. Set the Pipeline name : **MS Teams**
-3. Add a **Processor** in the tab **Processing** :
+    - Name:
+        
+        ```jsx
+        MS Teams
+        ```
+        
+2. Add a **Processor** in the tab **Processing** :
     - Type:
         
         ```jsx
@@ -47,7 +64,7 @@
         }(flat=true)"
         ```
 
-4.  Add 2 **Processors** in the tab **Metric Extraction** :
+3.  Add 2 **Processors** in the tab **Metric Extraction** :
     - **ms.teams.callDurationS**
         - Type:
             
@@ -131,7 +148,7 @@
             call.userPrincipalName
             callee.userPrincipalName
             ```
-5. Add a **Processor** in the tab **Processing** :
+4. Add a **Processor** in the tab **Processing** :
     - Type:
         
         ```jsx
@@ -148,7 +165,7 @@
     - Storage:
         
         ```tsx
-        ms_teams
+        Microsoft Teams Observability
         ```
             
-6. **Save** the Pipeline
+5. **Save** the Pipeline
