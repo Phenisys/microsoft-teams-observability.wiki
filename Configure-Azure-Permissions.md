@@ -1,5 +1,3 @@
-# Créer token/certificat sous Azure
-
 1. On a PC with internet access, open **Azure Active Directory admin center** using its [URL address](https://aad.portal.azure.com/).
 2. Select **Dashboard > Overview** and copy the **Tenant ID**.
     
