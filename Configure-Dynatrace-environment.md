@@ -169,3 +169,31 @@
         ```
             
 5. **Save** the Pipeline
+
+## 3 – Create a Dynamic route
+1. Go to **OpenPipeline** → **Logs** → **+ Dynamic routing**  
+    - Name  :
+        
+        ```jsx
+        Microsoft Teams Observability
+        ```
+        
+
+    - Matching condition:
+        
+        ```yaml
+        log.source == "MSTeams_CollectionHealth"
+        or log.source == "MSTeams_CallRecords_CallMetadata"
+        or log.source == "MSTeams_CallRecords_StreamDetails"
+        or log.source == "MSTeams_ServiceAnnouncement"
+        or log.source == "MSTeams_Sites"
+        ```
+        
+    - Pipeline:
+        
+        ```tsx
+        Microsoft Teams Observability
+
+        ```
+        
+ 
