@@ -96,7 +96,7 @@
             ms.teams.callDurationS
             ```
             
-        - Ajouter les Dimensions en mode Custom
+        - Add the dimensions in Custom mode:
             
             ```tsx
             call.id
@@ -138,7 +138,7 @@
             ms.teams.streamDurationS
             ```
             
-        - Ajouter les Dimensions en mode Custom
+        - Add the dimensions in Custom mode:
             
             ```tsx
             type
