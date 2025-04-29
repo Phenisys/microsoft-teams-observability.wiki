@@ -5,7 +5,7 @@
 
 
 ## 2 – Edit the collector configuration
-1. Put the collector and the configuration file in the directory of your choice.
+1. Put the collector, the configuration file and the licence file in the directory of your choice.
 2. Add your environnement details in the config.yaml.
 
 
