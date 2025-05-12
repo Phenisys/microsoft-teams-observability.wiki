@@ -16,7 +16,6 @@
 ```
 
 ### On Windows
-
 ```jsx
 C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\config.yaml”
 ```
@@ -24,7 +23,7 @@ C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\c
 
 ## 4 – Service automation
 
-### On Linux
+### On Linux
 To ensure the collector runs at system startup, we recommend to create a service for systemd.
 * [Create-Service bash script]()
 
