@@ -20,6 +20,15 @@
 ```jsx
 C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\config.yaml”
 ```
+
+
+## 4 – Service automation
+
+### On Linux
+To ensure the collector runs at system startup, we recommend to create a service for systemd.
+* [Create-Service bash script]()
+
+### On Windows
 To ensure the collector runs at system startup, you can create a **scheduled task** on Windows.
 * [Create-Scheduled-Task Powershell script example](https://github.com/Phenisys/microsoft-teams-observability/blob/main/windows/Create-Scheduled-Task.ps1)
 
