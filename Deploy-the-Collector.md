@@ -1,5 +1,5 @@
 ## 1 – Download the required files
-1. Download the **Windows executable** or the **Linux package** : [Dynatrace Agent Releases](https://github.com/Phenisys/microsoft-teams-observability/releases/tag/agent)
+1. Download the **Windows executable** or the **Linux package** : [Microsoft Teams Observability Agent Releases](https://github.com/Phenisys/microsoft-teams-observability/releases/tag/agent)
 2. Download the **configuration template** : [template_config.yaml](https://github.com/Phenisys/microsoft-teams-observability/blob/main/template_config.yaml)
 3. Retrieve your **license file** via [our trial form](https://phenisys.notion.site/17b56c8e31f7806b8cd4e0debfe539fb?pvs=105).
 
