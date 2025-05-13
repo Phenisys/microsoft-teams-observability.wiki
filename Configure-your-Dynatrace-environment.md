@@ -4,3 +4,6 @@ Found below the configuration steps for your specific backend.
 
 [Configure on Dynatrace](./Configure-the-MS-Teams-Observability-App-on-Dynatrace)
 
+# 2 - Configuration for other backends to come shortly
+
+Stay tuned.
