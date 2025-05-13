@@ -25,7 +25,7 @@ C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\c
 
 ## On Linux
 To ensure the collector runs at system startup, we recommend to create a service for systemd.
-* [Create-Service bash script]()
+* [Create-Service bash script example](https://github.com/Phenisys/microsoft-teams-observability/blob/main/linux/Install_service_for_ms-teams-observability-agent.sh)
 
 ## On Windows
 To ensure the collector runs at system startup, you can create a **scheduled task** on Windows.
