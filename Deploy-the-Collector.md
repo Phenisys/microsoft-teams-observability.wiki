@@ -1,8 +1,8 @@
 # 1 – Download the required files
 1. Download the **Windows executable** or the **Linux package** : [Microsoft Teams Observability Agent Releases](https://github.com/Phenisys/microsoft-teams-observability/releases/tag/agent)
-   1. This bash script provide you unattended download and installation for Linux environment : [Unattended script for download and installation on Linux](https://github.com/Phenisys/microsoft-teams-observability/blob/main/linux/Install_service_for_ms-teams-observability-agent.sh)
 2. Download the **configuration template** : [template_config.yaml](https://github.com/Phenisys/microsoft-teams-observability/blob/main/template_config.yaml)
 3. Retrieve your **license file** via [our trial form](https://phenisys.notion.site/17b56c8e31f7806b8cd4e0debfe539fb?pvs=105).
+4. We provide some examples for creating service automation. Please refer to [section 4](#service_automation) if needed.
 
 
 # 2 – Edit the collector configuration
@@ -22,7 +22,7 @@ C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\c
 ```
 
 
-# 4 – Service automation
+# 4 – Service automation <a name="service_automation"></a>
 
 ## On Linux
 To ensure the collector runs at system startup, we recommend to create a service for systemd.
