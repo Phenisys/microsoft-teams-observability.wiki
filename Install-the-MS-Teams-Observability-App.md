@@ -1,4 +1,4 @@
-We provide a few backend integrations
+We provide a few backend integrations.
 
 # 1 - Backend installation for Dynatrace
 
