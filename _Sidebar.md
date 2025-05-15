@@ -10,4 +10,4 @@
 
 
 ## Appendix
-### 1. [Metrics Dictionary Guide](./Metrics-Dictionary-Guide)
+* [Metrics Dictionary Guide](./Metrics-Dictionary-Guide)
