@@ -7,18 +7,18 @@
 
 # 2 – Edit the collector configuration
 1. Put the collector, the configuration file and the licence file in the directory of your choice.
-2. Add your environnement details in the config.yaml.
+2. Add your environnement details in the configuration file (config.yaml).
 
 
 # 3 – Run the collector
 ## On Linux
 ```jsx
-/YourPath/Phenisys/Agent_MSTeams --config "YourPath/Phenisys/config.yaml”
+/path/to/Agent_MSTeams_ubuntu_xxx.bin --config "path/to/my_custom_config.yaml”
 ```
 
 ## On Windows
 ```jsx
-C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\config.yaml”
+C:\path\to\Agent_MSTeams_windows_x64.exe --config "path\to\my_custom_config.yaml”
 ```
 
 
@@ -26,7 +26,7 @@ C:\YourPath\Phenisys\Agent_MSTeams_windows_x64.exe --config "YourPath\Phenisys\c
 
 ## On Linux
 To ensure the collector runs at system startup, we recommend to create a service for systemd.
-* [Create-Service bash script example](https://github.com/Phenisys/microsoft-teams-observability/blob/main/linux/Install_service_for_ms-teams-observability-agent.sh)
+* [Run the Agent as Linux service](https://github.com/Phenisys/microsoft-teams-observability/wiki/Run-the-Agent-as-Linux-service)
 
 ## On Windows
 To ensure the collector runs at system startup, you can create a **scheduled task** on Windows.
