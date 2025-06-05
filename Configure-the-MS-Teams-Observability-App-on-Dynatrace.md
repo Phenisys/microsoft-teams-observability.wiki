@@ -305,11 +305,16 @@
 
 2. Copy the token in the file config.yaml after "dynatrace_api_token"
 
-## 8 – Grant permission to the logs
-1. Depending on your Log access restrictions, you may have to allow the user to read the content of the bucket and the logs inside. To do so, create an Access Policy with following permissions:
+## 8 – Grant permission to the metrics and logs
+1. Depending on your access restrictions, you may have to allow the user to read the content of the bucket. To do so, create an Access Policy with following permissions:
    - Policy statement :
         
         ```jsx
+        //Home page metrics
+        ALLOW storage:buckets:read WHERE storage:bucket-name = "default_metrics";
+        ALLOW storage:metrics:read WHERE storage:bucket-name = "default_metrics";
+
+        // Call Diagnostics and Site Overview
         ALLOW storage:buckets:read WHERE storage:bucket-name = "ms_teams";
-        ALLOW storage:logs:read WHERE storage:bucket-name="ms_teams";
+        ALLOW storage:logs:read WHERE storage:bucket-name = "ms_teams";
         ```
