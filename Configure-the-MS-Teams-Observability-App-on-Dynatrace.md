@@ -93,7 +93,7 @@
         - Metric Key:
             
             ```tsx
-            ms.teams.callDurationS
+            log.ms.teams.callDurationS
             ```
             
         - Add the dimensions in Custom mode:
@@ -135,7 +135,7 @@
         - Metric Key:
             
             ```tsx
-            ms.teams.streamDurationS
+            log.ms.teams.streamDurationS
             ```
             
         - Add the dimensions in Custom mode:
@@ -145,10 +145,10 @@
             mediaLabel
             streamDirection
             streamHealth
-            call.userPrincipalName
+            caller.userPrincipalName
             callee.userPrincipalName
             ```
-4. Add a **Processor** in the tab **Processing** :
+4. Add a **Processor** in the tab **Storage** :
     - Type:
         
         ```jsx
