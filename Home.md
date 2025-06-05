@@ -1,4 +1,4 @@
-# ## Configuration Steps
+## Configuration Steps
 
 ### 1. [Configure Azure Permissions](./Configure-Azure-Permissions)
 ### 2. [Observability Backend](./Observability-Backend)
