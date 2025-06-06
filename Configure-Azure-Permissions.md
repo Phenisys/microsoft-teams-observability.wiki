@@ -1,7 +1,7 @@
 1. On a PC with internet access, open **Azure Active Directory admin center** using its [URL address](https://aad.portal.azure.com/).
 2. Select **Dashboard > Overview** and copy the **Tenant ID**.
     
-    ![](../../blob/main/src/assets/images/Azure/Screenshot_doc_MS_Teams_1.png?raw=true)
+    ![](../blob/main/src/assets/images/Azure/Screenshot_doc_MS_Teams_1.png?raw=true)
     
     Paste it somewhere in the text format (MS Word, OneNote, Notepad, email or else). You need to enter it in the **Dynatrace Extension Settings**. The Tenant ID allows Extension to identify all your account activities in Microsoft Teams. Basically, the Tenant ID is your directory identification.
     
