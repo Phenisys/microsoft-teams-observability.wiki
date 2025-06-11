@@ -81,7 +81,7 @@
         - Matching condition:
             
             ```tsx
-            log.source == "MSTeams_CallRecords_CallMetadata”
+            log.source == "MSTeams_CallRecords_CallMetadata"
             ```
             
         - Field extraction:
