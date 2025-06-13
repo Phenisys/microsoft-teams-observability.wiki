@@ -21,6 +21,16 @@
 C:\path\to\Agent_MSTeams_windows_x64.exe --config "path\to\my_custom_config.yaml”
 ```
 
+## Available options :
+
+* --config : Path to the config file (absolute or relative) - required
+* --call_id : Process specific call id for debug - optional
+* --ignore_state : Ignore existing state - optional
+* --enable_boot_start : Create service to enable auto start at boot (Linux only) - optional
+* --disable_boot_start : Remove service to disable auto start at boot (Linux only) - optional
+* --service_name_suffix : Add a suffix to the service that needs to be added/deleted - optional
+* --force_service_creation : A flag to override existing service when --enable_boot_start is used - optional
+* --version : Display current version of the Agent - optional
 
 # 4 – Service automation <a name="service_automation"></a>
 
