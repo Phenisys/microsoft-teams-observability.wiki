@@ -182,11 +182,7 @@
     - Matching condition:
         
         ```yaml
-        log.source == "MSTeams_CollectionHealth"
-        or log.source == "MSTeams_CallRecords_CallMetadata"
-        or log.source == "MSTeams_CallRecords_StreamDetails"
-        or log.source == "MSTeams_ServiceAnnouncement"
-        or log.source == "MSTeams_Sites"
+        matchesValue(log.source, "MSTeams_*")
         ```
         
     - Pipeline:
