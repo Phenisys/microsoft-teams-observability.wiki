@@ -12,4 +12,5 @@
 
 
 ## Appendix
+* [Estimate Required License](./Estimate-required-license)
 * [Metrics Dictionary Guide](./Metrics-Dictionary-Guide)
